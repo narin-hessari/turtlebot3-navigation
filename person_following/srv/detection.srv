@@ -1,0 +1,17 @@
+# DetectionService.srv
+
+# Request message
+string tag      # The tag/label for the object to be detected
+
+---
+# Response message
+bool object_found     # Indicates whether the object was found or not
+geometry_msgs/Point object_location    # Location of the object in the image
+float32 width_image
+float32 height_image
+
+float32 x_bounding_box
+float32 y_bounding_box
+float32 width_bounding_box
+float32 height_bounding_box
+

@@ -1,0 +1,16 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>wall_following</name>
+  <version>0.0.0</version>
+  <description>PID wall following from LiDAR range measurements</description>
+  <!-- The reserved address satisfies catkin's contact field. Use the project profile for contact. -->
+  <maintainer email="narin-hessari@example.org">Narin Hessari</maintainer>
+  <license>Unspecified</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>rospy</depend>
+  <depend>sensor_msgs</depend>
+  <exec_depend>obstacle_detection</exec_depend>
+  <exec_depend>turtlebot3_gazebo</exec_depend>
+</package>

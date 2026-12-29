@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>maze_solver</name>
+  <version>0.0.0</version>
+  <description>LiDAR wall following and corner handling for a maze</description>
+  <!-- The reserved address satisfies catkin's contact field. Use the project profile for contact. -->
+  <maintainer email="narin-hessari@example.org">Narin Hessari</maintainer>
+  <license>Unspecified</license>
+  <buildtool_depend>catkin</buildtool_depend>
+  <depend>geometry_msgs</depend>
+  <depend>nav_msgs</depend>
+  <depend>rospy</depend>
+  <depend>sensor_msgs</depend>
+  <exec_depend>gazebo_ros</exec_depend>
+  <exec_depend>turtlebot3_description</exec_depend>
+  <exec_depend>turtlebot3_gazebo</exec_depend>
+  <exec_depend>xacro</exec_depend>
+</package>
